@@ -1,0 +1,11 @@
+# Nur die App-Dateien, niemals persoenliche Daten
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
+!manifest.webmanifest
+!sw.js
+!icon-180.png
+!icon-192.png
+!icon-512.png
